@@ -1,0 +1,28 @@
+# Maven build output
+target/
+*.jar
+*.war
+
+# IDE files and directories
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.nbproject/
+
+# OS/System files
+Thumbs.db
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Docker
+docker-compose*.yml
+Dockerfile
+.dockerignore
